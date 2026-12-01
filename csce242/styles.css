@@ -58,10 +58,12 @@ body {
     margin-top: 3%;
 }
 
-.assignment-container {
-    display:flex;
-    flex-wrap:wrap;
-    gap:20px;
+.assignment-container,
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
 }
 
 .assignment, .project {
